@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/sm121.svg" width="100%" alt="Two sm_121a SMs from a GB10, whose CUDA cores spell MAX and SELZER. sm_121a = max, alexander, selzer">
+  <img src="assets/sm121.svg" width="100%" alt="MAX SELZER: inside one sm_121a SM, with CUDA cores and tensor cores firing. sm_121a = Selzer, Max, Alexander">
 </p>
 
 <p align="center">
