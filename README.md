@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/sm121.svg" width="100%" alt="MAX SELZER: inside one sm_121a SM, with CUDA cores and tensor cores firing. sm_121a = Selzer, Max, Alexander">
+  <img src="assets/sm121.svg" width="100%" alt="MAX SELZER. Arch sm_121a: m for Max, a for Alexander, s for Selzer. Beside it, one Blackwell SM with its CUDA cores and tensor cores">
 </p>
 
 <p align="center">
