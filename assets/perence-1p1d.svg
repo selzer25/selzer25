@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Perence 1P1D: Spark 0 prefills 40 layers and streams KV and SSM pages layer by layer over two RoCE links to Spark 1, which decodes with DFlash2 draft and verify.">
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#0f1a14" stroke-width="1"/></pattern>
+<linearGradient id="lime" x1="0" x2="1"><stop offset="0" stop-color="#76b900"/><stop offset="1" stop-color="#c6ff3d"/></linearGradient>
+</defs>
+<style>
+.lyr{opacity:.18;animation:lyr 4.8s linear infinite}
+@keyframes lyr{0%{opacity:.18}3%{opacity:1}55%{opacity:1}62%,100%{opacity:.18}}
+.pk{opacity:0;animation:pk 1.6s linear infinite both}
+@keyframes pk{from{transform:translateX(0);opacity:0}10%{opacity:1}90%{opacity:1}to{transform:translateX(250px);opacity:0}}
+.tok{fill:#1e2a23;animation:tok 4.8s steps(1) infinite}
+.ok{animation-name:ok}.no{animation-name:no}
+@keyframes ok{0%,30%{fill:#1e2a23}31%,92%{fill:#c6ff3d}93%,100%{fill:#1e2a23}}
+@keyframes no{0%,30%{fill:#1e2a23}31%,92%{fill:#ff4d5e}93%,100%{fill:#1e2a23}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.lyr{opacity:1}}
+</style>
+<rect width="1200" height="360" fill="#07090a"/><rect width="1200" height="360" fill="url(#grid)"/>
+<rect x="40" y="40" width="400" height="250" rx="12" fill="#0c1410" stroke="#2b5a3a" stroke-width="2"/>
+<text x="60" y="76" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-weight="700" font-size="20" fill="#f2f5f0">SPARK 0</text>
+<text x="420" y="76" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#76b900">--role prefill</text>
+<rect x="760" y="40" width="400" height="250" rx="12" fill="#0c1410" stroke="#2b5a3a" stroke-width="2"/>
+<text x="780" y="76" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-weight="700" font-size="20" fill="#f2f5f0">SPARK 1</text>
+<text x="1140" y="76" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#76b900">--role decode</text>
+<rect class="lyr" x="62" y="130" width="7" height="100" fill="#76b900" style="animation-delay:0.00s"/>
+<rect class="lyr" x="71" y="130" width="7" height="100" fill="#76b900" style="animation-delay:0.06s"/>
+<rect class="lyr" x="80" y="130" width="7" height="100" fill="#76b900" style="animation-delay:0.12s"/>
+<rect class="lyr" x="89" y="110" width="7" height="120" fill="#ffb000" style="animation-delay:0.18s"/>
+<rect class="lyr" x="98" y="130" width="7" height="100" fill="#76b900" style="animation-delay:0.24s"/>
+<rect class="lyr" x="107" y="130" width="7" height="100" fill="#76b900" style="animation-delay:0.30s"/>
+<rect class="lyr" x="116" y="130" width="7" height="100" fill="#76b900" style="animation-delay:0.36s"/>
+<rect class="lyr" x="125" y="110" width="7" height="120" fill="#ffb000" style="animation-delay:0.42s"/>
+<rect class="lyr" x="134" y="130" width="7" height="100" fill="#76b900" style="animation-delay:0.48s"/>
+<rect class="lyr" x="143" y="130" width="7" height="100" fill="#76b900" style="animation-delay:0.54s"/>
+<rect class="lyr" x="152" y="130" width="7" height="100" fill="#76b900" style="animation-delay:0.60s"/>
+<rect class="lyr" x="161" y="110" width="7" height="120" fill="#ffb000" style="animation-delay:0.66s"/>
+<rect class="lyr" x="170" y="130" width="7" height="100" fill="#76b900" style="animation-delay:0.72s"/>
+<rect class="lyr" x="179" y="130" width="7" height="100" fill="#76b900" style="animation-delay:0.78s"/>
+<rect class="lyr" x="188" y="130" width="7" height="100" fill="#76b900" style="animation-delay:0.84s"/>
+<rect class="lyr" x="197" y="110" width="7" height="120" fill="#ffb000" style="animation-delay:0.90s"/>
+<rect class="lyr" x="206" y="130" width="7" height="100" fill="#76b900" style="animation-delay:0.96s"/>
+<rect class="lyr" x="215" y="130" width="7" height="100" fill="#76b900" style="animation-delay:1.02s"/>
+<rect class="lyr" x="224" y="130" width="7" height="100" fill="#76b900" style="animation-delay:1.08s"/>
+<rect class="lyr" x="233" y="110" width="7" height="120" fill="#ffb000" style="animation-delay:1.14s"/>
+<rect class="lyr" x="242" y="130" width="7" height="100" fill="#76b900" style="animation-delay:1.20s"/>
+<rect class="lyr" x="251" y="130" width="7" height="100" fill="#76b900" style="animation-delay:1.26s"/>
+<rect class="lyr" x="260" y="130" width="7" height="100" fill="#76b900" style="animation-delay:1.32s"/>
+<rect class="lyr" x="269" y="110" width="7" height="120" fill="#ffb000" style="animation-delay:1.38s"/>
+<rect class="lyr" x="278" y="130" width="7" height="100" fill="#76b900" style="animation-delay:1.44s"/>
+<rect class="lyr" x="287" y="130" width="7" height="100" fill="#76b900" style="animation-delay:1.50s"/>
+<rect class="lyr" x="296" y="130" width="7" height="100" fill="#76b900" style="animation-delay:1.56s"/>
+<rect class="lyr" x="305" y="110" width="7" height="120" fill="#ffb000" style="animation-delay:1.62s"/>
+<rect class="lyr" x="314" y="130" width="7" height="100" fill="#76b900" style="animation-delay:1.68s"/>
+<rect class="lyr" x="323" y="130" width="7" height="100" fill="#76b900" style="animation-delay:1.74s"/>
+<rect class="lyr" x="332" y="130" width="7" height="100" fill="#76b900" style="animation-delay:1.80s"/>
+<rect class="lyr" x="341" y="110" width="7" height="120" fill="#ffb000" style="animation-delay:1.86s"/>
+<rect class="lyr" x="350" y="130" width="7" height="100" fill="#76b900" style="animation-delay:1.92s"/>
+<rect class="lyr" x="359" y="130" width="7" height="100" fill="#76b900" style="animation-delay:1.98s"/>
+<rect class="lyr" x="368" y="130" width="7" height="100" fill="#76b900" style="animation-delay:2.04s"/>
+<rect class="lyr" x="377" y="110" width="7" height="120" fill="#ffb000" style="animation-delay:2.10s"/>
+<rect class="lyr" x="386" y="130" width="7" height="100" fill="#76b900" style="animation-delay:2.16s"/>
+<rect class="lyr" x="395" y="130" width="7" height="100" fill="#76b900" style="animation-delay:2.22s"/>
+<rect class="lyr" x="404" y="130" width="7" height="100" fill="#76b900" style="animation-delay:2.28s"/>
+<rect class="lyr" x="413" y="110" width="7" height="120" fill="#ffb000" style="animation-delay:2.34s"/>
+<text x="60" y="262" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#9fb3a4"><tspan fill="#76b900">■</tspan> 30 linear attn  <tspan fill="#ffb000">■</tspan> 10 QSA sparse full</text>
+<text x="60" y="280" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#5d7a63">256-expert MoE · NVFP4 weights</text>
+<line x1="440" y1="150" x2="760" y2="150" stroke="#24402c" stroke-width="2" stroke-dasharray="4 6"/>
+<text x="600" y="132" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#5d7a63">200G CX-7 port 0</text>
+<g class="pk" style="animation-delay:0.0s"><rect x="455" y="141" width="40" height="18" rx="3" fill="url(#lime)"/><text x="475" y="154" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-weight="700" font-size="11" fill="#07090a">L0</text></g>
+<g class="pk" style="animation-delay:0.4s"><rect x="455" y="141" width="40" height="18" rx="3" fill="url(#lime)"/><text x="475" y="154" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-weight="700" font-size="11" fill="#07090a">L2</text></g>
+<g class="pk" style="animation-delay:0.8s"><rect x="455" y="141" width="40" height="18" rx="3" fill="url(#lime)"/><text x="475" y="154" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-weight="700" font-size="11" fill="#07090a">L4</text></g>
+<g class="pk" style="animation-delay:1.2s"><rect x="455" y="141" width="40" height="18" rx="3" fill="url(#lime)"/><text x="475" y="154" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-weight="700" font-size="11" fill="#07090a">L6</text></g>
+<line x1="440" y1="200" x2="760" y2="200" stroke="#24402c" stroke-width="2" stroke-dasharray="4 6"/>
+<text x="600" y="182" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#5d7a63">200G CX-7 port 1</text>
+<g class="pk" style="animation-delay:0.2s"><rect x="455" y="191" width="40" height="18" rx="3" fill="url(#lime)"/><text x="475" y="204" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-weight="700" font-size="11" fill="#07090a">L1</text></g>
+<g class="pk" style="animation-delay:0.6s"><rect x="455" y="191" width="40" height="18" rx="3" fill="url(#lime)"/><text x="475" y="204" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-weight="700" font-size="11" fill="#07090a">L3</text></g>
+<g class="pk" style="animation-delay:1.0s"><rect x="455" y="191" width="40" height="18" rx="3" fill="url(#lime)"/><text x="475" y="204" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-weight="700" font-size="11" fill="#07090a">L5</text></g>
+<g class="pk" style="animation-delay:1.4s"><rect x="455" y="191" width="40" height="18" rx="3" fill="url(#lime)"/><text x="475" y="204" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-weight="700" font-size="11" fill="#07090a">L7</text></g>
+<text x="600" y="250" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#dfe8e0">KV + SSM pages, layer by layer</text>
+<text x="600" y="270" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#5d7a63">RDMA over RoCE v2 · zero CPU copies</text>
+<text x="780" y="124" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#9fb3a4">DFlash2 draft → verify</text>
+<rect class="tok ok" x="780" y="140" width="18" height="34" rx="3" style="animation-delay:0.00s"/>
+<rect class="tok ok" x="802" y="140" width="18" height="34" rx="3" style="animation-delay:0.05s"/>
+<rect class="tok ok" x="824" y="140" width="18" height="34" rx="3" style="animation-delay:0.10s"/>
+<rect class="tok ok" x="846" y="140" width="18" height="34" rx="3" style="animation-delay:0.15s"/>
+<rect class="tok ok" x="868" y="140" width="18" height="34" rx="3" style="animation-delay:0.20s"/>
+<rect class="tok ok" x="890" y="140" width="18" height="34" rx="3" style="animation-delay:0.25s"/>
+<rect class="tok ok" x="912" y="140" width="18" height="34" rx="3" style="animation-delay:0.30s"/>
+<rect class="tok ok" x="934" y="140" width="18" height="34" rx="3" style="animation-delay:0.35s"/>
+<rect class="tok ok" x="956" y="140" width="18" height="34" rx="3" style="animation-delay:0.40s"/>
+<rect class="tok ok" x="978" y="140" width="18" height="34" rx="3" style="animation-delay:0.45s"/>
+<rect class="tok ok" x="1000" y="140" width="18" height="34" rx="3" style="animation-delay:0.50s"/>
+<rect class="tok ok" x="1022" y="140" width="18" height="34" rx="3" style="animation-delay:0.55s"/>
+<rect class="tok no" x="1044" y="140" width="18" height="34" rx="3" style="animation-delay:0.60s"/>
+<rect class="tok no" x="1066" y="140" width="18" height="34" rx="3" style="animation-delay:0.65s"/>
+<rect class="tok no" x="1088" y="140" width="18" height="34" rx="3" style="animation-delay:0.70s"/>
+<rect class="tok no" x="1110" y="140" width="18" height="34" rx="3" style="animation-delay:0.75s"/>
+<text x="780" y="206" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#9fb3a4"><tspan fill="#c6ff3d">■</tspan> accepted  <tspan fill="#ff4d5e">■</tspan> rejected, resample</text>
+<text x="780" y="262" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#5d7a63">BF16 / FP8 paged KV · radix prefix cache</text>
+<text x="780" y="280" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#5d7a63">CUDA graphs · OpenAI-compatible API</text>
+<text x="600" y="330" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#76b900">perence · native Rust + CUDA · 1P1D disaggregated inference across two DGX Sparks</text>
+</svg>
