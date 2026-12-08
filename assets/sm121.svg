@@ -335,7 +335,7 @@
 <g clip-path="url(#name)"><rect class="shimmer" x="-110" y="92" width="140" height="318" fill="url(#shim)"/></g>
 <text x="600" y="64" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="12" fill="#6b7178">sm_120 · 170 SMs · 21,760 CUDA cores</text>
 <text x="42" y="444" font-family="'IBM Plex Mono',monospace" font-size="18" fill="#9aa0a6" textLength="529" lengthAdjust="spacingAndGlyphs">keep talking and i'll evict you from my L2 cache.</text>
-<g class="type"><rect x="42" y="426" width="500" height="26" fill="#0d0f11"/><rect class="cur" x="42" y="427" width="10" height="21" fill="#76b900"/></g>
+<g class="type"><rect x="42" y="426" width="541" height="26" fill="#0d0f11"/><rect class="cur" x="42" y="427" width="10" height="21" fill="#76b900"/></g>
 <text x="42" y="482" font-family="'IBM Plex Mono',monospace" font-size="15" fill="#76b900">▸ ARCH</text>
 <text x="140" y="482" font-family="'IBM Plex Mono',monospace" font-size="15" fill="#e6e8ea"><tspan fill="#76b900" font-weight="600">s</tspan><tspan fill="#76b900" font-weight="600">m</tspan>_121<tspan fill="#76b900" font-weight="600">a</tspan> · Blackwell GB10</text>
 <text x="42" y="508" font-family="'IBM Plex Mono',monospace" font-size="15" fill="#76b900">▸ MEM</text>
