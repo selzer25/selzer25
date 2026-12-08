@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/sm121.svg" width="100%" alt="MAX SELZER: inside one sm_121a SM, with CUDA cores and tensor cores firing. sm_121a = Selzer, Max, Alexander">
+  <img src="assets/sm121.svg" width="100%" alt="An RTX 5090 (sm_120) badged MAX SELZER, beside one DGX Spark sm_121a SM with CUDA cores and tensor cores firing. sm_121a = Selzer, Max, Alexander">
 </p>
 
 <p align="center">
