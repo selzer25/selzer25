@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/sm121.svg" width="100%" alt="MAX SELZER: an animated sm_121 Blackwell GB10 die whose 48 SMs launch in a wave and whose tensor cores spell MAX, then SELZER">
+  <img src="assets/sm121.svg" width="100%" alt="MAX SELZER: inside one sm_121a SM, with CUDA cores and tensor cores firing. sm_121a = Selzer, Max, Alexander">
 </p>
 
 <p align="center">

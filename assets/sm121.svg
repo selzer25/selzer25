@@ -1,35 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-label="Max Selzer. An animated sm_121 Blackwell GB10 die whose 48 SMs launch in a wave and whose 192 tensor cores light up to spell MAX, then SELZER.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-label="Max Selzer. Inside one sm_121a streaming multiprocessor: four partitions of 32 CUDA cores and a tensor core each. SM stands for Selzer, Max; sm_121a for Selzer, Max, Alexander.">
 <defs>
 <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#0f1a14" stroke-width="1"/></pattern>
 <linearGradient id="lime" x1="0" x2="1"><stop offset="0" stop-color="#76b900"/><stop offset="1" stop-color="#c6ff3d"/></linearGradient>
-<linearGradient id="die" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b211e"/><stop offset=".5" stop-color="#0b0f0d"/><stop offset="1" stop-color="#1a231f"/></linearGradient>
-<linearGradient id="sub" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#123020"/><stop offset="1" stop-color="#0a1c13"/></linearGradient>
-<linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c6ff3d" stop-opacity="0"/><stop offset=".5" stop-color="#c6ff3d" stop-opacity=".28"/><stop offset="1" stop-color="#c6ff3d" stop-opacity="0"/></linearGradient>
-<radialGradient id="halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#76b900" stop-opacity=".22"/><stop offset="1" stop-color="#76b900" stop-opacity="0"/></radialGradient>
 <filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-<clipPath id="dieclip"><rect x="730" y="130" width="320" height="340" rx="6"/></clipPath>
 </defs>
 <style>
-.sm{fill:#132018;stroke:#2b4a33;stroke-width:1;animation:fire 7.2s ease-in-out infinite}
-@keyframes fire{0%,16%,50%,66%,100%{fill:#132018}3%,53%{fill:#c6ff3d}9%,59%{fill:#76b900}}
-.tc{fill:rgba(7,16,10,.5);animation:7.2s steps(1) infinite}
-.ta{animation-name:ta}.tb{animation-name:tb}.tab{animation-name:tab}
-@keyframes ta{0%{fill:rgba(7,16,10,.5)}17%{fill:#c6ff3d}48%{fill:rgba(7,16,10,.5)}}
-@keyframes tb{0%{fill:rgba(7,16,10,.5)}67%{fill:#c6ff3d}98%{fill:rgba(7,16,10,.5)}}
-@keyframes tab{0%{fill:rgba(7,16,10,.5)}17%{fill:#c6ff3d}48%{fill:rgba(7,16,10,.5)}67%{fill:#c6ff3d}98%{fill:rgba(7,16,10,.5)}}
-.l2{fill:#1d2a22;animation:flick 1.8s steps(2) infinite}
-@keyframes flick{50%{fill:#3d5c2a}}
-.scan{animation:scan 3.6s linear infinite}
-@keyframes scan{from{transform:translateY(-120px)}to{transform:translateY(480px)}}
+.cc{fill:#1f3a14;animation:cc 2.4s ease-out infinite}
+@keyframes cc{0%,40%,100%{fill:#1f3a14}6%{fill:#c6ff3d}20%{fill:#76b900}}
+.mma{fill:#3a2a05;animation:mma 2.4s ease-out infinite}
+@keyframes mma{0%,45%,100%{fill:#3a2a05}8%{fill:#ffd36b}22%{fill:#ffb000}}
 .pkt{fill:none;stroke:url(#lime);stroke-width:3;stroke-linecap:round;stroke-dasharray:14 400;animation:flow 2.4s linear infinite}
 @keyframes flow{from{stroke-dashoffset:414}to{stroke-dashoffset:0}}
 .type{animation:type 2.6s steps(41) .6s forwards}
 @keyframes type{to{transform:translateX(492px)}}
 .cur{animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
-.halo{animation:breathe 3.6s ease-in-out infinite}
-@keyframes breathe{50%{opacity:.45}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}.type{display:none}.ta,.tab{fill:#c6ff3d}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.type{display:none}.cc{fill:#76b900}.mma{fill:#ffb000}}
 </style>
 <rect width="1200" height="600" fill="#07090a"/><rect width="1200" height="600" fill="url(#grid)"/>
 <text x="60" y="118" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="18" fill="#76b900">// selzer25 · UK · @PcificLtd</text>
@@ -45,349 +31,306 @@
 <text x="170" y="496" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="17" fill="#dfe8e0">2× 200 Gbps ConnectX-7 RoCE</text>
 <text x="60" y="532" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="17" fill="#76b900">▸ DTYPE</text>
 <text x="170" y="532" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="17" fill="#dfe8e0">NVFP4 E2M1 · FP8 E4M3 · BF16</text>
-<path d="M548 418 H596 V350 H664" fill="none" stroke="#24402c" stroke-width="2"/>
-<path class="pkt" d="M548 418 H596 V350 H664" style="animation-delay:0.0s"/>
+<path d="M548 418 H590 V350 H640" fill="none" stroke="#24402c" stroke-width="2"/>
+<path class="pkt" d="M548 418 H590 V350 H640" style="animation-delay:0.0s"/>
 <circle cx="548" cy="418" r="3.5" fill="#76b900"/>
-<path d="M548 454 H606 V380 H664" fill="none" stroke="#24402c" stroke-width="2"/>
-<path class="pkt" d="M548 454 H606 V380 H664" style="animation-delay:0.45s"/>
+<path d="M548 454 H600 V380 H640" fill="none" stroke="#24402c" stroke-width="2"/>
+<path class="pkt" d="M548 454 H600 V380 H640" style="animation-delay:0.45s"/>
 <circle cx="548" cy="454" r="3.5" fill="#76b900"/>
-<path d="M548 490 H616 V410 H664" fill="none" stroke="#24402c" stroke-width="2"/>
-<path class="pkt" d="M548 490 H616 V410 H664" style="animation-delay:0.9s"/>
+<path d="M548 490 H610 V410 H640" fill="none" stroke="#24402c" stroke-width="2"/>
+<path class="pkt" d="M548 490 H610 V410 H640" style="animation-delay:0.9s"/>
 <circle cx="548" cy="490" r="3.5" fill="#76b900"/>
-<path d="M548 526 H626 V440 H664" fill="none" stroke="#24402c" stroke-width="2"/>
-<path class="pkt" d="M548 526 H626 V440 H664" style="animation-delay:1.35s"/>
+<path d="M548 526 H620 V440 H640" fill="none" stroke="#24402c" stroke-width="2"/>
+<path class="pkt" d="M548 526 H620 V440 H640" style="animation-delay:1.35s"/>
 <circle cx="548" cy="526" r="3.5" fill="#76b900"/>
-<rect class="halo" x="600" y="20" width="580" height="560" fill="url(#halo)"/>
-<rect x="682" y="62" width="8" height="10" fill="#c9a227"/><rect x="682" y="528" width="8" height="10" fill="#c9a227"/>
-<rect x="698" y="62" width="8" height="10" fill="#c9a227"/><rect x="698" y="528" width="8" height="10" fill="#c9a227"/>
-<rect x="714" y="62" width="8" height="10" fill="#c9a227"/><rect x="714" y="528" width="8" height="10" fill="#c9a227"/>
-<rect x="730" y="62" width="8" height="10" fill="#c9a227"/><rect x="730" y="528" width="8" height="10" fill="#c9a227"/>
-<rect x="746" y="62" width="8" height="10" fill="#c9a227"/><rect x="746" y="528" width="8" height="10" fill="#c9a227"/>
-<rect x="762" y="62" width="8" height="10" fill="#c9a227"/><rect x="762" y="528" width="8" height="10" fill="#c9a227"/>
-<rect x="778" y="62" width="8" height="10" fill="#c9a227"/><rect x="778" y="528" width="8" height="10" fill="#c9a227"/>
-<rect x="794" y="62" width="8" height="10" fill="#c9a227"/><rect x="794" y="528" width="8" height="10" fill="#c9a227"/>
-<rect x="810" y="62" width="8" height="10" fill="#c9a227"/><rect x="810" y="528" width="8" height="10" fill="#c9a227"/>
-<rect x="826" y="62" width="8" height="10" fill="#c9a227"/><rect x="826" y="528" width="8" height="10" fill="#c9a227"/>
-<rect x="842" y="62" width="8" height="10" fill="#c9a227"/><rect x="842" y="528" width="8" height="10" fill="#c9a227"/>
-<rect x="858" y="62" width="8" height="10" fill="#c9a227"/><rect x="858" y="528" width="8" height="10" fill="#c9a227"/>
-<rect x="874" y="62" width="8" height="10" fill="#c9a227"/><rect x="874" y="528" width="8" height="10" fill="#c9a227"/>
-<rect x="890" y="62" width="8" height="10" fill="#c9a227"/><rect x="890" y="528" width="8" height="10" fill="#c9a227"/>
-<rect x="906" y="62" width="8" height="10" fill="#c9a227"/><rect x="906" y="528" width="8" height="10" fill="#c9a227"/>
-<rect x="922" y="62" width="8" height="10" fill="#c9a227"/><rect x="922" y="528" width="8" height="10" fill="#c9a227"/>
-<rect x="938" y="62" width="8" height="10" fill="#c9a227"/><rect x="938" y="528" width="8" height="10" fill="#c9a227"/>
-<rect x="954" y="62" width="8" height="10" fill="#c9a227"/><rect x="954" y="528" width="8" height="10" fill="#c9a227"/>
-<rect x="970" y="62" width="8" height="10" fill="#c9a227"/><rect x="970" y="528" width="8" height="10" fill="#c9a227"/>
-<rect x="986" y="62" width="8" height="10" fill="#c9a227"/><rect x="986" y="528" width="8" height="10" fill="#c9a227"/>
-<rect x="1002" y="62" width="8" height="10" fill="#c9a227"/><rect x="1002" y="528" width="8" height="10" fill="#c9a227"/>
-<rect x="1018" y="62" width="8" height="10" fill="#c9a227"/><rect x="1018" y="528" width="8" height="10" fill="#c9a227"/>
-<rect x="1034" y="62" width="8" height="10" fill="#c9a227"/><rect x="1034" y="528" width="8" height="10" fill="#c9a227"/>
-<rect x="1050" y="62" width="8" height="10" fill="#c9a227"/><rect x="1050" y="528" width="8" height="10" fill="#c9a227"/>
-<rect x="1066" y="62" width="8" height="10" fill="#c9a227"/><rect x="1066" y="528" width="8" height="10" fill="#c9a227"/>
-<rect x="1082" y="62" width="8" height="10" fill="#c9a227"/><rect x="1082" y="528" width="8" height="10" fill="#c9a227"/>
-<rect x="1098" y="62" width="8" height="10" fill="#c9a227"/><rect x="1098" y="528" width="8" height="10" fill="#c9a227"/>
-<rect x="652" y="92" width="10" height="8" fill="#c9a227"/><rect x="1118" y="92" width="10" height="8" fill="#c9a227"/>
-<rect x="652" y="108" width="10" height="8" fill="#c9a227"/><rect x="1118" y="108" width="10" height="8" fill="#c9a227"/>
-<rect x="652" y="124" width="10" height="8" fill="#c9a227"/><rect x="1118" y="124" width="10" height="8" fill="#c9a227"/>
-<rect x="652" y="140" width="10" height="8" fill="#c9a227"/><rect x="1118" y="140" width="10" height="8" fill="#c9a227"/>
-<rect x="652" y="156" width="10" height="8" fill="#c9a227"/><rect x="1118" y="156" width="10" height="8" fill="#c9a227"/>
-<rect x="652" y="172" width="10" height="8" fill="#c9a227"/><rect x="1118" y="172" width="10" height="8" fill="#c9a227"/>
-<rect x="652" y="188" width="10" height="8" fill="#c9a227"/><rect x="1118" y="188" width="10" height="8" fill="#c9a227"/>
-<rect x="652" y="204" width="10" height="8" fill="#c9a227"/><rect x="1118" y="204" width="10" height="8" fill="#c9a227"/>
-<rect x="652" y="220" width="10" height="8" fill="#c9a227"/><rect x="1118" y="220" width="10" height="8" fill="#c9a227"/>
-<rect x="652" y="236" width="10" height="8" fill="#c9a227"/><rect x="1118" y="236" width="10" height="8" fill="#c9a227"/>
-<rect x="652" y="252" width="10" height="8" fill="#c9a227"/><rect x="1118" y="252" width="10" height="8" fill="#c9a227"/>
-<rect x="652" y="268" width="10" height="8" fill="#c9a227"/><rect x="1118" y="268" width="10" height="8" fill="#c9a227"/>
-<rect x="652" y="284" width="10" height="8" fill="#c9a227"/><rect x="1118" y="284" width="10" height="8" fill="#c9a227"/>
-<rect x="652" y="300" width="10" height="8" fill="#c9a227"/><rect x="1118" y="300" width="10" height="8" fill="#c9a227"/>
-<rect x="652" y="316" width="10" height="8" fill="#c9a227"/><rect x="1118" y="316" width="10" height="8" fill="#c9a227"/>
-<rect x="652" y="332" width="10" height="8" fill="#c9a227"/><rect x="1118" y="332" width="10" height="8" fill="#c9a227"/>
-<rect x="652" y="348" width="10" height="8" fill="#c9a227"/><rect x="1118" y="348" width="10" height="8" fill="#c9a227"/>
-<rect x="652" y="364" width="10" height="8" fill="#c9a227"/><rect x="1118" y="364" width="10" height="8" fill="#c9a227"/>
-<rect x="652" y="380" width="10" height="8" fill="#c9a227"/><rect x="1118" y="380" width="10" height="8" fill="#c9a227"/>
-<rect x="652" y="396" width="10" height="8" fill="#c9a227"/><rect x="1118" y="396" width="10" height="8" fill="#c9a227"/>
-<rect x="652" y="412" width="10" height="8" fill="#c9a227"/><rect x="1118" y="412" width="10" height="8" fill="#c9a227"/>
-<rect x="652" y="428" width="10" height="8" fill="#c9a227"/><rect x="1118" y="428" width="10" height="8" fill="#c9a227"/>
-<rect x="652" y="444" width="10" height="8" fill="#c9a227"/><rect x="1118" y="444" width="10" height="8" fill="#c9a227"/>
-<rect x="652" y="460" width="10" height="8" fill="#c9a227"/><rect x="1118" y="460" width="10" height="8" fill="#c9a227"/>
-<rect x="652" y="476" width="10" height="8" fill="#c9a227"/><rect x="1118" y="476" width="10" height="8" fill="#c9a227"/>
-<rect x="652" y="492" width="10" height="8" fill="#c9a227"/><rect x="1118" y="492" width="10" height="8" fill="#c9a227"/>
-<rect x="652" y="508" width="10" height="8" fill="#c9a227"/><rect x="1118" y="508" width="10" height="8" fill="#c9a227"/>
-<rect x="660" y="70" width="460" height="460" rx="14" fill="url(#sub)" stroke="#2b5a3a" stroke-width="2"/>
-<path d="M676 86 h22 l-22 22z" fill="#c9a227"/>
-<text x="1104" y="98" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#4f7a5c" letter-spacing="2">SLZR-121A</text>
-<text x="676" y="516" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#4f7a5c" letter-spacing="2">48 SM · TSMC 3NM · 2026</text>
-<rect x="730" y="130" width="320" height="340" rx="6" fill="url(#die)" stroke="#3a4a40" stroke-width="1.5"/>
-<rect class="sm" x="740" y="140" width="34" height="34" rx="3" style="animation-delay:0.00s"/>
-<rect class="tc" x="741" y="141" width="17" height="17" rx="1.5" style="animation-delay:0.00s"/>
-<rect class="tc" x="760" y="141" width="17" height="17" rx="1.5" style="animation-delay:0.03s"/>
-<rect class="tc" x="741" y="160" width="17" height="17" rx="1.5" style="animation-delay:0.00s"/>
-<rect class="tc ta" x="760" y="160" width="17" height="17" rx="1.5" style="animation-delay:0.03s"/>
-<rect class="sm" x="778" y="140" width="34" height="34" rx="3" style="animation-delay:0.06s"/>
-<rect class="tc tb" x="779" y="141" width="17" height="17" rx="1.5" style="animation-delay:0.06s"/>
-<rect class="tc tb" x="798" y="141" width="17" height="17" rx="1.5" style="animation-delay:0.09s"/>
-<rect class="tc tb" x="779" y="160" width="17" height="17" rx="1.5" style="animation-delay:0.06s"/>
-<rect class="tc" x="798" y="160" width="17" height="17" rx="1.5" style="animation-delay:0.09s"/>
-<rect class="sm" x="816" y="140" width="34" height="34" rx="3" style="animation-delay:0.12s"/>
-<rect class="tc tb" x="817" y="141" width="17" height="17" rx="1.5" style="animation-delay:0.12s"/>
-<rect class="tc" x="836" y="141" width="17" height="17" rx="1.5" style="animation-delay:0.15s"/>
-<rect class="tc" x="817" y="160" width="17" height="17" rx="1.5" style="animation-delay:0.12s"/>
-<rect class="tc ta" x="836" y="160" width="17" height="17" rx="1.5" style="animation-delay:0.15s"/>
-<rect class="sm" x="854" y="140" width="34" height="34" rx="3" style="animation-delay:0.18s"/>
-<rect class="tc tb" x="855" y="141" width="17" height="17" rx="1.5" style="animation-delay:0.18s"/>
-<rect class="tc tb" x="874" y="141" width="17" height="17" rx="1.5" style="animation-delay:0.21s"/>
-<rect class="tc tb" x="855" y="160" width="17" height="17" rx="1.5" style="animation-delay:0.18s"/>
-<rect class="tc" x="874" y="160" width="17" height="17" rx="1.5" style="animation-delay:0.21s"/>
-<rect class="sm" x="892" y="140" width="34" height="34" rx="3" style="animation-delay:0.24s"/>
-<rect class="tc tb" x="893" y="141" width="17" height="17" rx="1.5" style="animation-delay:0.24s"/>
-<rect class="tc" x="912" y="141" width="17" height="17" rx="1.5" style="animation-delay:0.27s"/>
-<rect class="tc ta" x="893" y="160" width="17" height="17" rx="1.5" style="animation-delay:0.24s"/>
-<rect class="tc" x="912" y="160" width="17" height="17" rx="1.5" style="animation-delay:0.27s"/>
-<rect class="sm" x="930" y="140" width="34" height="34" rx="3" style="animation-delay:0.30s"/>
-<rect class="tc tb" x="931" y="141" width="17" height="17" rx="1.5" style="animation-delay:0.30s"/>
-<rect class="tc" x="950" y="141" width="17" height="17" rx="1.5" style="animation-delay:0.33s"/>
-<rect class="tc tb" x="931" y="160" width="17" height="17" rx="1.5" style="animation-delay:0.30s"/>
-<rect class="tc ta" x="950" y="160" width="17" height="17" rx="1.5" style="animation-delay:0.33s"/>
-<rect class="sm" x="968" y="140" width="34" height="34" rx="3" style="animation-delay:0.36s"/>
-<rect class="tc" x="969" y="141" width="17" height="17" rx="1.5" style="animation-delay:0.36s"/>
-<rect class="tc" x="988" y="141" width="17" height="17" rx="1.5" style="animation-delay:0.39s"/>
-<rect class="tc" x="969" y="160" width="17" height="17" rx="1.5" style="animation-delay:0.36s"/>
-<rect class="tc ta" x="988" y="160" width="17" height="17" rx="1.5" style="animation-delay:0.39s"/>
-<rect class="sm" x="1006" y="140" width="34" height="34" rx="3" style="animation-delay:0.42s"/>
-<rect class="tc" x="1007" y="141" width="17" height="17" rx="1.5" style="animation-delay:0.42s"/>
-<rect class="tc" x="1026" y="141" width="17" height="17" rx="1.5" style="animation-delay:0.45s"/>
-<rect class="tc" x="1007" y="160" width="17" height="17" rx="1.5" style="animation-delay:0.42s"/>
-<rect class="tc" x="1026" y="160" width="17" height="17" rx="1.5" style="animation-delay:0.45s"/>
-<rect class="sm" x="740" y="178" width="34" height="34" rx="3" style="animation-delay:0.06s"/>
-<rect class="tc" x="741" y="179" width="17" height="17" rx="1.5" style="animation-delay:0.00s"/>
-<rect class="tc ta" x="760" y="179" width="17" height="17" rx="1.5" style="animation-delay:0.03s"/>
-<rect class="tc" x="741" y="198" width="17" height="17" rx="1.5" style="animation-delay:0.00s"/>
-<rect class="tc ta" x="760" y="198" width="17" height="17" rx="1.5" style="animation-delay:0.03s"/>
-<rect class="sm" x="778" y="178" width="34" height="34" rx="3" style="animation-delay:0.12s"/>
-<rect class="tc tb" x="779" y="179" width="17" height="17" rx="1.5" style="animation-delay:0.06s"/>
-<rect class="tc tb" x="798" y="179" width="17" height="17" rx="1.5" style="animation-delay:0.09s"/>
-<rect class="tc ta" x="779" y="198" width="17" height="17" rx="1.5" style="animation-delay:0.06s"/>
-<rect class="tc" x="798" y="198" width="17" height="17" rx="1.5" style="animation-delay:0.09s"/>
-<rect class="sm" x="816" y="178" width="34" height="34" rx="3" style="animation-delay:0.18s"/>
-<rect class="tc tb" x="817" y="179" width="17" height="17" rx="1.5" style="animation-delay:0.12s"/>
-<rect class="tc ta" x="836" y="179" width="17" height="17" rx="1.5" style="animation-delay:0.15s"/>
-<rect class="tc tab" x="817" y="198" width="17" height="17" rx="1.5" style="animation-delay:0.12s"/>
-<rect class="tc ta" x="836" y="198" width="17" height="17" rx="1.5" style="animation-delay:0.15s"/>
-<rect class="sm" x="854" y="178" width="34" height="34" rx="3" style="animation-delay:0.24s"/>
-<rect class="tc tb" x="855" y="179" width="17" height="17" rx="1.5" style="animation-delay:0.18s"/>
-<rect class="tc tb" x="874" y="179" width="17" height="17" rx="1.5" style="animation-delay:0.21s"/>
-<rect class="tc tb" x="855" y="198" width="17" height="17" rx="1.5" style="animation-delay:0.18s"/>
-<rect class="tc ta" x="874" y="198" width="17" height="17" rx="1.5" style="animation-delay:0.21s"/>
-<rect class="sm" x="892" y="178" width="34" height="34" rx="3" style="animation-delay:0.30s"/>
-<rect class="tc ta" x="893" y="179" width="17" height="17" rx="1.5" style="animation-delay:0.24s"/>
-<rect class="tc" x="912" y="179" width="17" height="17" rx="1.5" style="animation-delay:0.27s"/>
-<rect class="tc" x="893" y="198" width="17" height="17" rx="1.5" style="animation-delay:0.24s"/>
-<rect class="tc ta" x="912" y="198" width="17" height="17" rx="1.5" style="animation-delay:0.27s"/>
-<rect class="sm" x="930" y="178" width="34" height="34" rx="3" style="animation-delay:0.36s"/>
-<rect class="tc tb" x="931" y="179" width="17" height="17" rx="1.5" style="animation-delay:0.30s"/>
-<rect class="tc ta" x="950" y="179" width="17" height="17" rx="1.5" style="animation-delay:0.33s"/>
-<rect class="tc tb" x="931" y="198" width="17" height="17" rx="1.5" style="animation-delay:0.30s"/>
-<rect class="tc ta" x="950" y="198" width="17" height="17" rx="1.5" style="animation-delay:0.33s"/>
-<rect class="sm" x="968" y="178" width="34" height="34" rx="3" style="animation-delay:0.42s"/>
-<rect class="tc" x="969" y="179" width="17" height="17" rx="1.5" style="animation-delay:0.36s"/>
-<rect class="tc ta" x="988" y="179" width="17" height="17" rx="1.5" style="animation-delay:0.39s"/>
-<rect class="tc" x="969" y="198" width="17" height="17" rx="1.5" style="animation-delay:0.36s"/>
-<rect class="tc ta" x="988" y="198" width="17" height="17" rx="1.5" style="animation-delay:0.39s"/>
-<rect class="sm" x="1006" y="178" width="34" height="34" rx="3" style="animation-delay:0.48s"/>
-<rect class="tc" x="1007" y="179" width="17" height="17" rx="1.5" style="animation-delay:0.42s"/>
-<rect class="tc" x="1026" y="179" width="17" height="17" rx="1.5" style="animation-delay:0.45s"/>
-<rect class="tc" x="1007" y="198" width="17" height="17" rx="1.5" style="animation-delay:0.42s"/>
-<rect class="tc" x="1026" y="198" width="17" height="17" rx="1.5" style="animation-delay:0.45s"/>
-<rect class="sm" x="740" y="216" width="34" height="34" rx="3" style="animation-delay:0.12s"/>
-<rect class="tc" x="741" y="217" width="17" height="17" rx="1.5" style="animation-delay:0.00s"/>
-<rect class="tc ta" x="760" y="217" width="17" height="17" rx="1.5" style="animation-delay:0.03s"/>
-<rect class="tc" x="741" y="236" width="17" height="17" rx="1.5" style="animation-delay:0.00s"/>
-<rect class="tc ta" x="760" y="236" width="17" height="17" rx="1.5" style="animation-delay:0.03s"/>
-<rect class="sm" x="778" y="216" width="34" height="34" rx="3" style="animation-delay:0.18s"/>
-<rect class="tc tab" x="779" y="217" width="17" height="17" rx="1.5" style="animation-delay:0.06s"/>
-<rect class="tc tb" x="798" y="217" width="17" height="17" rx="1.5" style="animation-delay:0.09s"/>
-<rect class="tc" x="779" y="236" width="17" height="17" rx="1.5" style="animation-delay:0.06s"/>
-<rect class="tc ta" x="798" y="236" width="17" height="17" rx="1.5" style="animation-delay:0.09s"/>
-<rect class="sm" x="816" y="216" width="34" height="34" rx="3" style="animation-delay:0.24s"/>
-<rect class="tc tab" x="817" y="217" width="17" height="17" rx="1.5" style="animation-delay:0.12s"/>
-<rect class="tc ta" x="836" y="217" width="17" height="17" rx="1.5" style="animation-delay:0.15s"/>
-<rect class="tc" x="817" y="236" width="17" height="17" rx="1.5" style="animation-delay:0.12s"/>
-<rect class="tc ta" x="836" y="236" width="17" height="17" rx="1.5" style="animation-delay:0.15s"/>
-<rect class="sm" x="854" y="216" width="34" height="34" rx="3" style="animation-delay:0.30s"/>
-<rect class="tc tb" x="855" y="217" width="17" height="17" rx="1.5" style="animation-delay:0.18s"/>
-<rect class="tc tab" x="874" y="217" width="17" height="17" rx="1.5" style="animation-delay:0.21s"/>
-<rect class="tc" x="855" y="236" width="17" height="17" rx="1.5" style="animation-delay:0.18s"/>
-<rect class="tc ta" x="874" y="236" width="17" height="17" rx="1.5" style="animation-delay:0.21s"/>
-<rect class="sm" x="892" y="216" width="34" height="34" rx="3" style="animation-delay:0.36s"/>
-<rect class="tc tb" x="893" y="217" width="17" height="17" rx="1.5" style="animation-delay:0.24s"/>
-<rect class="tc ta" x="912" y="217" width="17" height="17" rx="1.5" style="animation-delay:0.27s"/>
-<rect class="tc ta" x="893" y="236" width="17" height="17" rx="1.5" style="animation-delay:0.24s"/>
-<rect class="tc ta" x="912" y="236" width="17" height="17" rx="1.5" style="animation-delay:0.27s"/>
-<rect class="sm" x="930" y="216" width="34" height="34" rx="3" style="animation-delay:0.42s"/>
-<rect class="tc tb" x="931" y="217" width="17" height="17" rx="1.5" style="animation-delay:0.30s"/>
-<rect class="tc tab" x="950" y="217" width="17" height="17" rx="1.5" style="animation-delay:0.33s"/>
-<rect class="tc" x="931" y="236" width="17" height="17" rx="1.5" style="animation-delay:0.30s"/>
-<rect class="tc" x="950" y="236" width="17" height="17" rx="1.5" style="animation-delay:0.33s"/>
-<rect class="sm" x="968" y="216" width="34" height="34" rx="3" style="animation-delay:0.48s"/>
-<rect class="tc tb" x="969" y="217" width="17" height="17" rx="1.5" style="animation-delay:0.36s"/>
-<rect class="tc ta" x="988" y="217" width="17" height="17" rx="1.5" style="animation-delay:0.39s"/>
-<rect class="tc ta" x="969" y="236" width="17" height="17" rx="1.5" style="animation-delay:0.36s"/>
-<rect class="tc" x="988" y="236" width="17" height="17" rx="1.5" style="animation-delay:0.39s"/>
-<rect class="sm" x="1006" y="216" width="34" height="34" rx="3" style="animation-delay:0.54s"/>
-<rect class="tc" x="1007" y="217" width="17" height="17" rx="1.5" style="animation-delay:0.42s"/>
-<rect class="tc" x="1026" y="217" width="17" height="17" rx="1.5" style="animation-delay:0.45s"/>
-<rect class="tc" x="1007" y="236" width="17" height="17" rx="1.5" style="animation-delay:0.42s"/>
-<rect class="tc" x="1026" y="236" width="17" height="17" rx="1.5" style="animation-delay:0.45s"/>
-<rect class="sm" x="740" y="254" width="34" height="34" rx="3" style="animation-delay:0.18s"/>
-<rect class="tc" x="741" y="255" width="17" height="17" rx="1.5" style="animation-delay:0.00s"/>
-<rect class="tc ta" x="760" y="255" width="17" height="17" rx="1.5" style="animation-delay:0.03s"/>
-<rect class="tc" x="741" y="274" width="17" height="17" rx="1.5" style="animation-delay:0.00s"/>
-<rect class="tc ta" x="760" y="274" width="17" height="17" rx="1.5" style="animation-delay:0.03s"/>
-<rect class="sm" x="778" y="254" width="34" height="34" rx="3" style="animation-delay:0.24s"/>
-<rect class="tc" x="779" y="255" width="17" height="17" rx="1.5" style="animation-delay:0.06s"/>
-<rect class="tc ta" x="798" y="255" width="17" height="17" rx="1.5" style="animation-delay:0.09s"/>
-<rect class="tc tb" x="779" y="274" width="17" height="17" rx="1.5" style="animation-delay:0.06s"/>
-<rect class="tc tb" x="798" y="274" width="17" height="17" rx="1.5" style="animation-delay:0.09s"/>
-<rect class="sm" x="816" y="254" width="34" height="34" rx="3" style="animation-delay:0.30s"/>
-<rect class="tc" x="817" y="255" width="17" height="17" rx="1.5" style="animation-delay:0.12s"/>
-<rect class="tc ta" x="836" y="255" width="17" height="17" rx="1.5" style="animation-delay:0.15s"/>
-<rect class="tc tb" x="817" y="274" width="17" height="17" rx="1.5" style="animation-delay:0.12s"/>
-<rect class="tc ta" x="836" y="274" width="17" height="17" rx="1.5" style="animation-delay:0.15s"/>
-<rect class="sm" x="854" y="254" width="34" height="34" rx="3" style="animation-delay:0.36s"/>
-<rect class="tc" x="855" y="255" width="17" height="17" rx="1.5" style="animation-delay:0.18s"/>
-<rect class="tc ta" x="874" y="255" width="17" height="17" rx="1.5" style="animation-delay:0.21s"/>
-<rect class="tc tb" x="855" y="274" width="17" height="17" rx="1.5" style="animation-delay:0.18s"/>
-<rect class="tc tab" x="874" y="274" width="17" height="17" rx="1.5" style="animation-delay:0.21s"/>
-<rect class="sm" x="892" y="254" width="34" height="34" rx="3" style="animation-delay:0.42s"/>
-<rect class="tc ta" x="893" y="255" width="17" height="17" rx="1.5" style="animation-delay:0.24s"/>
-<rect class="tc ta" x="912" y="255" width="17" height="17" rx="1.5" style="animation-delay:0.27s"/>
-<rect class="tc tb" x="893" y="274" width="17" height="17" rx="1.5" style="animation-delay:0.24s"/>
-<rect class="tc ta" x="912" y="274" width="17" height="17" rx="1.5" style="animation-delay:0.27s"/>
-<rect class="sm" x="930" y="254" width="34" height="34" rx="3" style="animation-delay:0.48s"/>
-<rect class="tc" x="931" y="255" width="17" height="17" rx="1.5" style="animation-delay:0.30s"/>
-<rect class="tc" x="950" y="255" width="17" height="17" rx="1.5" style="animation-delay:0.33s"/>
-<rect class="tc tb" x="931" y="274" width="17" height="17" rx="1.5" style="animation-delay:0.30s"/>
-<rect class="tc tab" x="950" y="274" width="17" height="17" rx="1.5" style="animation-delay:0.33s"/>
-<rect class="sm" x="968" y="254" width="34" height="34" rx="3" style="animation-delay:0.54s"/>
-<rect class="tc ta" x="969" y="255" width="17" height="17" rx="1.5" style="animation-delay:0.36s"/>
-<rect class="tc" x="988" y="255" width="17" height="17" rx="1.5" style="animation-delay:0.39s"/>
-<rect class="tc" x="969" y="274" width="17" height="17" rx="1.5" style="animation-delay:0.36s"/>
-<rect class="tc ta" x="988" y="274" width="17" height="17" rx="1.5" style="animation-delay:0.39s"/>
-<rect class="sm" x="1006" y="254" width="34" height="34" rx="3" style="animation-delay:0.60s"/>
-<rect class="tc" x="1007" y="255" width="17" height="17" rx="1.5" style="animation-delay:0.42s"/>
-<rect class="tc" x="1026" y="255" width="17" height="17" rx="1.5" style="animation-delay:0.45s"/>
-<rect class="tc" x="1007" y="274" width="17" height="17" rx="1.5" style="animation-delay:0.42s"/>
-<rect class="tc" x="1026" y="274" width="17" height="17" rx="1.5" style="animation-delay:0.45s"/>
-<rect class="sm" x="740" y="292" width="34" height="34" rx="3" style="animation-delay:0.24s"/>
-<rect class="tc" x="741" y="293" width="17" height="17" rx="1.5" style="animation-delay:0.00s"/>
-<rect class="tc ta" x="760" y="293" width="17" height="17" rx="1.5" style="animation-delay:0.03s"/>
-<rect class="tc" x="741" y="312" width="17" height="17" rx="1.5" style="animation-delay:0.00s"/>
-<rect class="tc ta" x="760" y="312" width="17" height="17" rx="1.5" style="animation-delay:0.03s"/>
-<rect class="sm" x="778" y="292" width="34" height="34" rx="3" style="animation-delay:0.30s"/>
-<rect class="tc" x="779" y="293" width="17" height="17" rx="1.5" style="animation-delay:0.06s"/>
-<rect class="tc" x="798" y="293" width="17" height="17" rx="1.5" style="animation-delay:0.09s"/>
-<rect class="tc" x="779" y="312" width="17" height="17" rx="1.5" style="animation-delay:0.06s"/>
-<rect class="tc tb" x="798" y="312" width="17" height="17" rx="1.5" style="animation-delay:0.09s"/>
-<rect class="sm" x="816" y="292" width="34" height="34" rx="3" style="animation-delay:0.36s"/>
-<rect class="tc tb" x="817" y="293" width="17" height="17" rx="1.5" style="animation-delay:0.12s"/>
-<rect class="tc ta" x="836" y="293" width="17" height="17" rx="1.5" style="animation-delay:0.15s"/>
-<rect class="tc" x="817" y="312" width="17" height="17" rx="1.5" style="animation-delay:0.12s"/>
-<rect class="tc ta" x="836" y="312" width="17" height="17" rx="1.5" style="animation-delay:0.15s"/>
-<rect class="sm" x="854" y="292" width="34" height="34" rx="3" style="animation-delay:0.42s"/>
-<rect class="tc tb" x="855" y="293" width="17" height="17" rx="1.5" style="animation-delay:0.18s"/>
-<rect class="tc ta" x="874" y="293" width="17" height="17" rx="1.5" style="animation-delay:0.21s"/>
-<rect class="tc tb" x="855" y="312" width="17" height="17" rx="1.5" style="animation-delay:0.18s"/>
-<rect class="tc tab" x="874" y="312" width="17" height="17" rx="1.5" style="animation-delay:0.21s"/>
-<rect class="sm" x="892" y="292" width="34" height="34" rx="3" style="animation-delay:0.48s"/>
-<rect class="tc" x="893" y="293" width="17" height="17" rx="1.5" style="animation-delay:0.24s"/>
-<rect class="tc ta" x="912" y="293" width="17" height="17" rx="1.5" style="animation-delay:0.27s"/>
-<rect class="tc" x="893" y="312" width="17" height="17" rx="1.5" style="animation-delay:0.24s"/>
-<rect class="tc ta" x="912" y="312" width="17" height="17" rx="1.5" style="animation-delay:0.27s"/>
-<rect class="sm" x="930" y="292" width="34" height="34" rx="3" style="animation-delay:0.54s"/>
-<rect class="tc tb" x="931" y="293" width="17" height="17" rx="1.5" style="animation-delay:0.30s"/>
-<rect class="tc ta" x="950" y="293" width="17" height="17" rx="1.5" style="animation-delay:0.33s"/>
-<rect class="tc tb" x="931" y="312" width="17" height="17" rx="1.5" style="animation-delay:0.30s"/>
-<rect class="tc tab" x="950" y="312" width="17" height="17" rx="1.5" style="animation-delay:0.33s"/>
-<rect class="sm" x="968" y="292" width="34" height="34" rx="3" style="animation-delay:0.60s"/>
-<rect class="tc tb" x="969" y="293" width="17" height="17" rx="1.5" style="animation-delay:0.36s"/>
-<rect class="tc ta" x="988" y="293" width="17" height="17" rx="1.5" style="animation-delay:0.39s"/>
-<rect class="tc" x="969" y="312" width="17" height="17" rx="1.5" style="animation-delay:0.36s"/>
-<rect class="tc ta" x="988" y="312" width="17" height="17" rx="1.5" style="animation-delay:0.39s"/>
-<rect class="sm" x="1006" y="292" width="34" height="34" rx="3" style="animation-delay:0.66s"/>
-<rect class="tc" x="1007" y="293" width="17" height="17" rx="1.5" style="animation-delay:0.42s"/>
-<rect class="tc" x="1026" y="293" width="17" height="17" rx="1.5" style="animation-delay:0.45s"/>
-<rect class="tc" x="1007" y="312" width="17" height="17" rx="1.5" style="animation-delay:0.42s"/>
-<rect class="tc" x="1026" y="312" width="17" height="17" rx="1.5" style="animation-delay:0.45s"/>
-<rect class="sm" x="740" y="330" width="34" height="34" rx="3" style="animation-delay:0.30s"/>
-<rect class="tc" x="741" y="331" width="17" height="17" rx="1.5" style="animation-delay:0.00s"/>
-<rect class="tc ta" x="760" y="331" width="17" height="17" rx="1.5" style="animation-delay:0.03s"/>
-<rect class="tc" x="741" y="350" width="17" height="17" rx="1.5" style="animation-delay:0.00s"/>
-<rect class="tc" x="760" y="350" width="17" height="17" rx="1.5" style="animation-delay:0.03s"/>
-<rect class="sm" x="778" y="330" width="34" height="34" rx="3" style="animation-delay:0.36s"/>
-<rect class="tc tb" x="779" y="331" width="17" height="17" rx="1.5" style="animation-delay:0.06s"/>
-<rect class="tc" x="798" y="331" width="17" height="17" rx="1.5" style="animation-delay:0.09s"/>
-<rect class="tc tb" x="779" y="350" width="17" height="17" rx="1.5" style="animation-delay:0.06s"/>
-<rect class="tc tb" x="798" y="350" width="17" height="17" rx="1.5" style="animation-delay:0.09s"/>
-<rect class="sm" x="816" y="330" width="34" height="34" rx="3" style="animation-delay:0.42s"/>
-<rect class="tc" x="817" y="331" width="17" height="17" rx="1.5" style="animation-delay:0.12s"/>
-<rect class="tc ta" x="836" y="331" width="17" height="17" rx="1.5" style="animation-delay:0.15s"/>
-<rect class="tc tb" x="817" y="350" width="17" height="17" rx="1.5" style="animation-delay:0.12s"/>
-<rect class="tc" x="836" y="350" width="17" height="17" rx="1.5" style="animation-delay:0.15s"/>
-<rect class="sm" x="854" y="330" width="34" height="34" rx="3" style="animation-delay:0.48s"/>
-<rect class="tc tb" x="855" y="331" width="17" height="17" rx="1.5" style="animation-delay:0.18s"/>
-<rect class="tc ta" x="874" y="331" width="17" height="17" rx="1.5" style="animation-delay:0.21s"/>
-<rect class="tc tb" x="855" y="350" width="17" height="17" rx="1.5" style="animation-delay:0.18s"/>
-<rect class="tc tb" x="874" y="350" width="17" height="17" rx="1.5" style="animation-delay:0.21s"/>
-<rect class="sm" x="892" y="330" width="34" height="34" rx="3" style="animation-delay:0.54s"/>
-<rect class="tc" x="893" y="331" width="17" height="17" rx="1.5" style="animation-delay:0.24s"/>
-<rect class="tc ta" x="912" y="331" width="17" height="17" rx="1.5" style="animation-delay:0.27s"/>
-<rect class="tc tb" x="893" y="350" width="17" height="17" rx="1.5" style="animation-delay:0.24s"/>
-<rect class="tc" x="912" y="350" width="17" height="17" rx="1.5" style="animation-delay:0.27s"/>
-<rect class="sm" x="930" y="330" width="34" height="34" rx="3" style="animation-delay:0.60s"/>
-<rect class="tc tb" x="931" y="331" width="17" height="17" rx="1.5" style="animation-delay:0.30s"/>
-<rect class="tc ta" x="950" y="331" width="17" height="17" rx="1.5" style="animation-delay:0.33s"/>
-<rect class="tc tb" x="931" y="350" width="17" height="17" rx="1.5" style="animation-delay:0.30s"/>
-<rect class="tc" x="950" y="350" width="17" height="17" rx="1.5" style="animation-delay:0.33s"/>
-<rect class="sm" x="968" y="330" width="34" height="34" rx="3" style="animation-delay:0.66s"/>
-<rect class="tc tb" x="969" y="331" width="17" height="17" rx="1.5" style="animation-delay:0.36s"/>
-<rect class="tc ta" x="988" y="331" width="17" height="17" rx="1.5" style="animation-delay:0.39s"/>
-<rect class="tc tb" x="969" y="350" width="17" height="17" rx="1.5" style="animation-delay:0.36s"/>
-<rect class="tc" x="988" y="350" width="17" height="17" rx="1.5" style="animation-delay:0.39s"/>
-<rect class="sm" x="1006" y="330" width="34" height="34" rx="3" style="animation-delay:0.72s"/>
-<rect class="tc" x="1007" y="331" width="17" height="17" rx="1.5" style="animation-delay:0.42s"/>
-<rect class="tc" x="1026" y="331" width="17" height="17" rx="1.5" style="animation-delay:0.45s"/>
-<rect class="tc" x="1007" y="350" width="17" height="17" rx="1.5" style="animation-delay:0.42s"/>
-<rect class="tc" x="1026" y="350" width="17" height="17" rx="1.5" style="animation-delay:0.45s"/>
-<rect class="l2" x="740" y="374" width="8" height="22" style="animation-delay:0.0s"/>
-<rect class="l2" x="750" y="374" width="8" height="22" style="animation-delay:0.3s"/>
-<rect class="l2" x="760" y="374" width="8" height="22" style="animation-delay:0.6s"/>
-<rect class="l2" x="770" y="374" width="8" height="22" style="animation-delay:0.9s"/>
-<rect class="l2" x="780" y="374" width="8" height="22" style="animation-delay:1.2s"/>
-<rect class="l2" x="790" y="374" width="8" height="22" style="animation-delay:1.5s"/>
-<rect class="l2" x="800" y="374" width="8" height="22" style="animation-delay:0.1s"/>
-<rect class="l2" x="810" y="374" width="8" height="22" style="animation-delay:0.4s"/>
-<rect class="l2" x="820" y="374" width="8" height="22" style="animation-delay:0.7s"/>
-<rect class="l2" x="830" y="374" width="8" height="22" style="animation-delay:1.0s"/>
-<rect class="l2" x="840" y="374" width="8" height="22" style="animation-delay:1.3s"/>
-<rect class="l2" x="850" y="374" width="8" height="22" style="animation-delay:1.6s"/>
-<rect class="l2" x="860" y="374" width="8" height="22" style="animation-delay:0.2s"/>
-<rect class="l2" x="870" y="374" width="8" height="22" style="animation-delay:0.5s"/>
-<rect class="l2" x="880" y="374" width="8" height="22" style="animation-delay:0.8s"/>
-<rect class="l2" x="890" y="374" width="8" height="22" style="animation-delay:1.1s"/>
-<rect class="l2" x="900" y="374" width="8" height="22" style="animation-delay:1.4s"/>
-<rect class="l2" x="910" y="374" width="8" height="22" style="animation-delay:0.0s"/>
-<rect class="l2" x="920" y="374" width="8" height="22" style="animation-delay:0.3s"/>
-<rect class="l2" x="930" y="374" width="8" height="22" style="animation-delay:0.6s"/>
-<rect class="l2" x="940" y="374" width="8" height="22" style="animation-delay:0.9s"/>
-<rect class="l2" x="950" y="374" width="8" height="22" style="animation-delay:1.2s"/>
-<rect class="l2" x="960" y="374" width="8" height="22" style="animation-delay:1.5s"/>
-<rect class="l2" x="970" y="374" width="8" height="22" style="animation-delay:0.1s"/>
-<rect class="l2" x="980" y="374" width="8" height="22" style="animation-delay:0.4s"/>
-<rect class="l2" x="990" y="374" width="8" height="22" style="animation-delay:0.7s"/>
-<rect class="l2" x="1000" y="374" width="8" height="22" style="animation-delay:1.0s"/>
-<rect class="l2" x="1010" y="374" width="8" height="22" style="animation-delay:1.3s"/>
-<rect class="l2" x="1020" y="374" width="8" height="22" style="animation-delay:1.6s"/>
-<rect class="l2" x="1030" y="374" width="8" height="22" style="animation-delay:0.2s"/>
-<text x="890" y="434" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-weight="700" font-size="34" fill="url(#lime)" filter="url(#glow)">sm_121a</text>
-<text x="890" y="456" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5d7a63" letter-spacing="1">write_name&lt;&lt;&lt;48 SM, 4 TC&gt;&gt;&gt;()</text>
-<g clip-path="url(#dieclip)"><rect class="scan" x="730" y="130" width="320" height="90" fill="url(#scan)"/></g>
+<rect x="640" y="30" width="520" height="540" rx="10" fill="#0c1410" stroke="#2b5a3a" stroke-width="2"/>
+<text x="660" y="84" font-family="'Arial Black','Helvetica Neue',Impact,'Liberation Sans',sans-serif" font-weight="900" font-size="44" fill="#f2f5f0">SM</text>
+<text x="760" y="66" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-weight="700" font-size="22" fill="#c6ff3d" textLength="92.4" lengthAdjust="spacingAndGlyphs">sm_121a</text>
+<path d="M845.8 72 V86 H872" fill="none" stroke="#5d7a63" stroke-width="1.5"/>
+<text x="878" y="90" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#dfe8e0"><tspan fill="#c6ff3d">a</tspan>  Alexander</text>
+<path d="M779.8 72 V102 H872" fill="none" stroke="#5d7a63" stroke-width="1.5"/>
+<text x="878" y="106" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#dfe8e0"><tspan fill="#c6ff3d">m</tspan>  Max</text>
+<path d="M766.6 72 V118 H872" fill="none" stroke="#5d7a63" stroke-width="1.5"/>
+<text x="878" y="122" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#dfe8e0"><tspan fill="#c6ff3d">s</tspan>  Selzer</text>
+<text x="1144" y="60" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5d7a63">SM 0 of 48 · GB10</text>
+<text x="1144" y="100" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#9fb3a4"><tspan fill="#76b900">■</tspan> CUDA core ×128</text>
+<text x="1144" y="116" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#9fb3a4"><tspan fill="#ffb000">■</tspan> Tensor core ×4</text>
+<rect x="656" y="132" width="488" height="18" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="900.0" y="144.6" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#9fb3a4">L1 Instruction Cache</text>
+<rect x="656" y="158" width="240" height="14" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="776.0" y="168.2" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#9fb3a4">L0 Instruction Cache</text>
+<rect x="656" y="176" width="240" height="14" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="776.0" y="186.2" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#9fb3a4">Warp Scheduler · Dispatch (32 thr/clk)</text>
+<rect x="656" y="194" width="240" height="16" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="776.0" y="205.2" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#9fb3a4">Register File (16,384 × 32-bit)</text>
+<rect class="cc" x="656" y="216" width="17" height="16" rx="1.5" style="animation-delay:0.00s"/>
+<rect class="cc" x="675" y="216" width="17" height="16" rx="1.5" style="animation-delay:0.07s"/>
+<rect class="cc" x="694" y="216" width="17" height="16" rx="1.5" style="animation-delay:0.14s"/>
+<rect class="cc" x="713" y="216" width="17" height="16" rx="1.5" style="animation-delay:0.21s"/>
+<rect class="cc" x="732" y="216" width="17" height="16" rx="1.5" style="animation-delay:0.28s"/>
+<rect class="cc" x="751" y="216" width="17" height="16" rx="1.5" style="animation-delay:0.35s"/>
+<rect class="cc" x="770" y="216" width="17" height="16" rx="1.5" style="animation-delay:0.42s"/>
+<rect class="cc" x="789" y="216" width="17" height="16" rx="1.5" style="animation-delay:0.49s"/>
+<rect class="cc" x="656" y="234" width="17" height="16" rx="1.5" style="animation-delay:0.00s"/>
+<rect class="cc" x="675" y="234" width="17" height="16" rx="1.5" style="animation-delay:0.07s"/>
+<rect class="cc" x="694" y="234" width="17" height="16" rx="1.5" style="animation-delay:0.14s"/>
+<rect class="cc" x="713" y="234" width="17" height="16" rx="1.5" style="animation-delay:0.21s"/>
+<rect class="cc" x="732" y="234" width="17" height="16" rx="1.5" style="animation-delay:0.28s"/>
+<rect class="cc" x="751" y="234" width="17" height="16" rx="1.5" style="animation-delay:0.35s"/>
+<rect class="cc" x="770" y="234" width="17" height="16" rx="1.5" style="animation-delay:0.42s"/>
+<rect class="cc" x="789" y="234" width="17" height="16" rx="1.5" style="animation-delay:0.49s"/>
+<rect class="cc" x="656" y="252" width="17" height="16" rx="1.5" style="animation-delay:0.00s"/>
+<rect class="cc" x="675" y="252" width="17" height="16" rx="1.5" style="animation-delay:0.07s"/>
+<rect class="cc" x="694" y="252" width="17" height="16" rx="1.5" style="animation-delay:0.14s"/>
+<rect class="cc" x="713" y="252" width="17" height="16" rx="1.5" style="animation-delay:0.21s"/>
+<rect class="cc" x="732" y="252" width="17" height="16" rx="1.5" style="animation-delay:0.28s"/>
+<rect class="cc" x="751" y="252" width="17" height="16" rx="1.5" style="animation-delay:0.35s"/>
+<rect class="cc" x="770" y="252" width="17" height="16" rx="1.5" style="animation-delay:0.42s"/>
+<rect class="cc" x="789" y="252" width="17" height="16" rx="1.5" style="animation-delay:0.49s"/>
+<rect class="cc" x="656" y="270" width="17" height="16" rx="1.5" style="animation-delay:0.00s"/>
+<rect class="cc" x="675" y="270" width="17" height="16" rx="1.5" style="animation-delay:0.07s"/>
+<rect class="cc" x="694" y="270" width="17" height="16" rx="1.5" style="animation-delay:0.14s"/>
+<rect class="cc" x="713" y="270" width="17" height="16" rx="1.5" style="animation-delay:0.21s"/>
+<rect class="cc" x="732" y="270" width="17" height="16" rx="1.5" style="animation-delay:0.28s"/>
+<rect class="cc" x="751" y="270" width="17" height="16" rx="1.5" style="animation-delay:0.35s"/>
+<rect class="cc" x="770" y="270" width="17" height="16" rx="1.5" style="animation-delay:0.42s"/>
+<rect class="cc" x="789" y="270" width="17" height="16" rx="1.5" style="animation-delay:0.49s"/>
+<rect x="814" y="216" width="82" height="70" rx="2" fill="#1d1607" stroke="#6b4c00"/>
+<text x="855" y="228" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-weight="700" font-size="8.5" fill="#ffb000">TENSOR CORE</text>
+<rect class="mma" x="833" y="234" width="10" height="10" rx="1" style="animation-delay:0.00s"/>
+<rect class="mma" x="845" y="234" width="10" height="10" rx="1" style="animation-delay:0.09s"/>
+<rect class="mma" x="857" y="234" width="10" height="10" rx="1" style="animation-delay:0.18s"/>
+<rect class="mma" x="869" y="234" width="10" height="10" rx="1" style="animation-delay:0.27s"/>
+<rect class="mma" x="833" y="246" width="10" height="10" rx="1" style="animation-delay:0.09s"/>
+<rect class="mma" x="845" y="246" width="10" height="10" rx="1" style="animation-delay:0.18s"/>
+<rect class="mma" x="857" y="246" width="10" height="10" rx="1" style="animation-delay:0.27s"/>
+<rect class="mma" x="869" y="246" width="10" height="10" rx="1" style="animation-delay:0.36s"/>
+<rect class="mma" x="833" y="258" width="10" height="10" rx="1" style="animation-delay:0.18s"/>
+<rect class="mma" x="845" y="258" width="10" height="10" rx="1" style="animation-delay:0.27s"/>
+<rect class="mma" x="857" y="258" width="10" height="10" rx="1" style="animation-delay:0.36s"/>
+<rect class="mma" x="869" y="258" width="10" height="10" rx="1" style="animation-delay:0.45s"/>
+<rect class="mma" x="833" y="270" width="10" height="10" rx="1" style="animation-delay:0.27s"/>
+<rect class="mma" x="845" y="270" width="10" height="10" rx="1" style="animation-delay:0.36s"/>
+<rect class="mma" x="857" y="270" width="10" height="10" rx="1" style="animation-delay:0.45s"/>
+<rect class="mma" x="869" y="270" width="10" height="10" rx="1" style="animation-delay:0.54s"/>
+<rect x="656.0" y="290" width="35" height="14" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="673.5" y="299.9" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#9fb3a4">LD/ST</text>
+<rect x="694.5" y="290" width="35" height="14" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="712.0" y="299.9" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#9fb3a4">LD/ST</text>
+<rect x="733.0" y="290" width="35" height="14" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="750.5" y="299.9" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#9fb3a4">LD/ST</text>
+<rect x="771.5" y="290" width="35" height="14" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="789.0" y="299.9" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#9fb3a4">LD/ST</text>
+<rect x="814" y="290" width="82" height="14" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="855.0" y="299.9" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#9fb3a4">SFU</text>
+<rect x="904" y="158" width="240" height="14" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="1024.0" y="168.2" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#9fb3a4">L0 Instruction Cache</text>
+<rect x="904" y="176" width="240" height="14" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="1024.0" y="186.2" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#9fb3a4">Warp Scheduler · Dispatch (32 thr/clk)</text>
+<rect x="904" y="194" width="240" height="16" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="1024.0" y="205.2" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#9fb3a4">Register File (16,384 × 32-bit)</text>
+<rect class="cc" x="904" y="216" width="17" height="16" rx="1.5" style="animation-delay:0.30s"/>
+<rect class="cc" x="923" y="216" width="17" height="16" rx="1.5" style="animation-delay:0.37s"/>
+<rect class="cc" x="942" y="216" width="17" height="16" rx="1.5" style="animation-delay:0.44s"/>
+<rect class="cc" x="961" y="216" width="17" height="16" rx="1.5" style="animation-delay:0.51s"/>
+<rect class="cc" x="980" y="216" width="17" height="16" rx="1.5" style="animation-delay:0.58s"/>
+<rect class="cc" x="999" y="216" width="17" height="16" rx="1.5" style="animation-delay:0.65s"/>
+<rect class="cc" x="1018" y="216" width="17" height="16" rx="1.5" style="animation-delay:0.72s"/>
+<rect class="cc" x="1037" y="216" width="17" height="16" rx="1.5" style="animation-delay:0.79s"/>
+<rect class="cc" x="904" y="234" width="17" height="16" rx="1.5" style="animation-delay:0.30s"/>
+<rect class="cc" x="923" y="234" width="17" height="16" rx="1.5" style="animation-delay:0.37s"/>
+<rect class="cc" x="942" y="234" width="17" height="16" rx="1.5" style="animation-delay:0.44s"/>
+<rect class="cc" x="961" y="234" width="17" height="16" rx="1.5" style="animation-delay:0.51s"/>
+<rect class="cc" x="980" y="234" width="17" height="16" rx="1.5" style="animation-delay:0.58s"/>
+<rect class="cc" x="999" y="234" width="17" height="16" rx="1.5" style="animation-delay:0.65s"/>
+<rect class="cc" x="1018" y="234" width="17" height="16" rx="1.5" style="animation-delay:0.72s"/>
+<rect class="cc" x="1037" y="234" width="17" height="16" rx="1.5" style="animation-delay:0.79s"/>
+<rect class="cc" x="904" y="252" width="17" height="16" rx="1.5" style="animation-delay:0.30s"/>
+<rect class="cc" x="923" y="252" width="17" height="16" rx="1.5" style="animation-delay:0.37s"/>
+<rect class="cc" x="942" y="252" width="17" height="16" rx="1.5" style="animation-delay:0.44s"/>
+<rect class="cc" x="961" y="252" width="17" height="16" rx="1.5" style="animation-delay:0.51s"/>
+<rect class="cc" x="980" y="252" width="17" height="16" rx="1.5" style="animation-delay:0.58s"/>
+<rect class="cc" x="999" y="252" width="17" height="16" rx="1.5" style="animation-delay:0.65s"/>
+<rect class="cc" x="1018" y="252" width="17" height="16" rx="1.5" style="animation-delay:0.72s"/>
+<rect class="cc" x="1037" y="252" width="17" height="16" rx="1.5" style="animation-delay:0.79s"/>
+<rect class="cc" x="904" y="270" width="17" height="16" rx="1.5" style="animation-delay:0.30s"/>
+<rect class="cc" x="923" y="270" width="17" height="16" rx="1.5" style="animation-delay:0.37s"/>
+<rect class="cc" x="942" y="270" width="17" height="16" rx="1.5" style="animation-delay:0.44s"/>
+<rect class="cc" x="961" y="270" width="17" height="16" rx="1.5" style="animation-delay:0.51s"/>
+<rect class="cc" x="980" y="270" width="17" height="16" rx="1.5" style="animation-delay:0.58s"/>
+<rect class="cc" x="999" y="270" width="17" height="16" rx="1.5" style="animation-delay:0.65s"/>
+<rect class="cc" x="1018" y="270" width="17" height="16" rx="1.5" style="animation-delay:0.72s"/>
+<rect class="cc" x="1037" y="270" width="17" height="16" rx="1.5" style="animation-delay:0.79s"/>
+<rect x="1062" y="216" width="82" height="70" rx="2" fill="#1d1607" stroke="#6b4c00"/>
+<text x="1103" y="228" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-weight="700" font-size="8.5" fill="#ffb000">TENSOR CORE</text>
+<rect class="mma" x="1081" y="234" width="10" height="10" rx="1" style="animation-delay:0.30s"/>
+<rect class="mma" x="1093" y="234" width="10" height="10" rx="1" style="animation-delay:0.39s"/>
+<rect class="mma" x="1105" y="234" width="10" height="10" rx="1" style="animation-delay:0.48s"/>
+<rect class="mma" x="1117" y="234" width="10" height="10" rx="1" style="animation-delay:0.57s"/>
+<rect class="mma" x="1081" y="246" width="10" height="10" rx="1" style="animation-delay:0.39s"/>
+<rect class="mma" x="1093" y="246" width="10" height="10" rx="1" style="animation-delay:0.48s"/>
+<rect class="mma" x="1105" y="246" width="10" height="10" rx="1" style="animation-delay:0.57s"/>
+<rect class="mma" x="1117" y="246" width="10" height="10" rx="1" style="animation-delay:0.66s"/>
+<rect class="mma" x="1081" y="258" width="10" height="10" rx="1" style="animation-delay:0.48s"/>
+<rect class="mma" x="1093" y="258" width="10" height="10" rx="1" style="animation-delay:0.57s"/>
+<rect class="mma" x="1105" y="258" width="10" height="10" rx="1" style="animation-delay:0.66s"/>
+<rect class="mma" x="1117" y="258" width="10" height="10" rx="1" style="animation-delay:0.75s"/>
+<rect class="mma" x="1081" y="270" width="10" height="10" rx="1" style="animation-delay:0.57s"/>
+<rect class="mma" x="1093" y="270" width="10" height="10" rx="1" style="animation-delay:0.66s"/>
+<rect class="mma" x="1105" y="270" width="10" height="10" rx="1" style="animation-delay:0.75s"/>
+<rect class="mma" x="1117" y="270" width="10" height="10" rx="1" style="animation-delay:0.84s"/>
+<rect x="904.0" y="290" width="35" height="14" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="921.5" y="299.9" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#9fb3a4">LD/ST</text>
+<rect x="942.5" y="290" width="35" height="14" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="960.0" y="299.9" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#9fb3a4">LD/ST</text>
+<rect x="981.0" y="290" width="35" height="14" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="998.5" y="299.9" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#9fb3a4">LD/ST</text>
+<rect x="1019.5" y="290" width="35" height="14" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="1037.0" y="299.9" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#9fb3a4">LD/ST</text>
+<rect x="1062" y="290" width="82" height="14" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="1103.0" y="299.9" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#9fb3a4">SFU</text>
+<rect x="656" y="330" width="240" height="14" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="776.0" y="340.2" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#9fb3a4">L0 Instruction Cache</text>
+<rect x="656" y="348" width="240" height="14" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="776.0" y="358.2" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#9fb3a4">Warp Scheduler · Dispatch (32 thr/clk)</text>
+<rect x="656" y="366" width="240" height="16" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="776.0" y="377.2" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#9fb3a4">Register File (16,384 × 32-bit)</text>
+<rect class="cc" x="656" y="388" width="17" height="16" rx="1.5" style="animation-delay:0.60s"/>
+<rect class="cc" x="675" y="388" width="17" height="16" rx="1.5" style="animation-delay:0.67s"/>
+<rect class="cc" x="694" y="388" width="17" height="16" rx="1.5" style="animation-delay:0.74s"/>
+<rect class="cc" x="713" y="388" width="17" height="16" rx="1.5" style="animation-delay:0.81s"/>
+<rect class="cc" x="732" y="388" width="17" height="16" rx="1.5" style="animation-delay:0.88s"/>
+<rect class="cc" x="751" y="388" width="17" height="16" rx="1.5" style="animation-delay:0.95s"/>
+<rect class="cc" x="770" y="388" width="17" height="16" rx="1.5" style="animation-delay:1.02s"/>
+<rect class="cc" x="789" y="388" width="17" height="16" rx="1.5" style="animation-delay:1.09s"/>
+<rect class="cc" x="656" y="406" width="17" height="16" rx="1.5" style="animation-delay:0.60s"/>
+<rect class="cc" x="675" y="406" width="17" height="16" rx="1.5" style="animation-delay:0.67s"/>
+<rect class="cc" x="694" y="406" width="17" height="16" rx="1.5" style="animation-delay:0.74s"/>
+<rect class="cc" x="713" y="406" width="17" height="16" rx="1.5" style="animation-delay:0.81s"/>
+<rect class="cc" x="732" y="406" width="17" height="16" rx="1.5" style="animation-delay:0.88s"/>
+<rect class="cc" x="751" y="406" width="17" height="16" rx="1.5" style="animation-delay:0.95s"/>
+<rect class="cc" x="770" y="406" width="17" height="16" rx="1.5" style="animation-delay:1.02s"/>
+<rect class="cc" x="789" y="406" width="17" height="16" rx="1.5" style="animation-delay:1.09s"/>
+<rect class="cc" x="656" y="424" width="17" height="16" rx="1.5" style="animation-delay:0.60s"/>
+<rect class="cc" x="675" y="424" width="17" height="16" rx="1.5" style="animation-delay:0.67s"/>
+<rect class="cc" x="694" y="424" width="17" height="16" rx="1.5" style="animation-delay:0.74s"/>
+<rect class="cc" x="713" y="424" width="17" height="16" rx="1.5" style="animation-delay:0.81s"/>
+<rect class="cc" x="732" y="424" width="17" height="16" rx="1.5" style="animation-delay:0.88s"/>
+<rect class="cc" x="751" y="424" width="17" height="16" rx="1.5" style="animation-delay:0.95s"/>
+<rect class="cc" x="770" y="424" width="17" height="16" rx="1.5" style="animation-delay:1.02s"/>
+<rect class="cc" x="789" y="424" width="17" height="16" rx="1.5" style="animation-delay:1.09s"/>
+<rect class="cc" x="656" y="442" width="17" height="16" rx="1.5" style="animation-delay:0.60s"/>
+<rect class="cc" x="675" y="442" width="17" height="16" rx="1.5" style="animation-delay:0.67s"/>
+<rect class="cc" x="694" y="442" width="17" height="16" rx="1.5" style="animation-delay:0.74s"/>
+<rect class="cc" x="713" y="442" width="17" height="16" rx="1.5" style="animation-delay:0.81s"/>
+<rect class="cc" x="732" y="442" width="17" height="16" rx="1.5" style="animation-delay:0.88s"/>
+<rect class="cc" x="751" y="442" width="17" height="16" rx="1.5" style="animation-delay:0.95s"/>
+<rect class="cc" x="770" y="442" width="17" height="16" rx="1.5" style="animation-delay:1.02s"/>
+<rect class="cc" x="789" y="442" width="17" height="16" rx="1.5" style="animation-delay:1.09s"/>
+<rect x="814" y="388" width="82" height="70" rx="2" fill="#1d1607" stroke="#6b4c00"/>
+<text x="855" y="400" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-weight="700" font-size="8.5" fill="#ffb000">TENSOR CORE</text>
+<rect class="mma" x="833" y="406" width="10" height="10" rx="1" style="animation-delay:0.60s"/>
+<rect class="mma" x="845" y="406" width="10" height="10" rx="1" style="animation-delay:0.69s"/>
+<rect class="mma" x="857" y="406" width="10" height="10" rx="1" style="animation-delay:0.78s"/>
+<rect class="mma" x="869" y="406" width="10" height="10" rx="1" style="animation-delay:0.87s"/>
+<rect class="mma" x="833" y="418" width="10" height="10" rx="1" style="animation-delay:0.69s"/>
+<rect class="mma" x="845" y="418" width="10" height="10" rx="1" style="animation-delay:0.78s"/>
+<rect class="mma" x="857" y="418" width="10" height="10" rx="1" style="animation-delay:0.87s"/>
+<rect class="mma" x="869" y="418" width="10" height="10" rx="1" style="animation-delay:0.96s"/>
+<rect class="mma" x="833" y="430" width="10" height="10" rx="1" style="animation-delay:0.78s"/>
+<rect class="mma" x="845" y="430" width="10" height="10" rx="1" style="animation-delay:0.87s"/>
+<rect class="mma" x="857" y="430" width="10" height="10" rx="1" style="animation-delay:0.96s"/>
+<rect class="mma" x="869" y="430" width="10" height="10" rx="1" style="animation-delay:1.05s"/>
+<rect class="mma" x="833" y="442" width="10" height="10" rx="1" style="animation-delay:0.87s"/>
+<rect class="mma" x="845" y="442" width="10" height="10" rx="1" style="animation-delay:0.96s"/>
+<rect class="mma" x="857" y="442" width="10" height="10" rx="1" style="animation-delay:1.05s"/>
+<rect class="mma" x="869" y="442" width="10" height="10" rx="1" style="animation-delay:1.14s"/>
+<rect x="656.0" y="462" width="35" height="14" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="673.5" y="471.9" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#9fb3a4">LD/ST</text>
+<rect x="694.5" y="462" width="35" height="14" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="712.0" y="471.9" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#9fb3a4">LD/ST</text>
+<rect x="733.0" y="462" width="35" height="14" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="750.5" y="471.9" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#9fb3a4">LD/ST</text>
+<rect x="771.5" y="462" width="35" height="14" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="789.0" y="471.9" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#9fb3a4">LD/ST</text>
+<rect x="814" y="462" width="82" height="14" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="855.0" y="471.9" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#9fb3a4">SFU</text>
+<rect x="904" y="330" width="240" height="14" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="1024.0" y="340.2" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#9fb3a4">L0 Instruction Cache</text>
+<rect x="904" y="348" width="240" height="14" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="1024.0" y="358.2" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#9fb3a4">Warp Scheduler · Dispatch (32 thr/clk)</text>
+<rect x="904" y="366" width="240" height="16" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="1024.0" y="377.2" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#9fb3a4">Register File (16,384 × 32-bit)</text>
+<rect class="cc" x="904" y="388" width="17" height="16" rx="1.5" style="animation-delay:0.90s"/>
+<rect class="cc" x="923" y="388" width="17" height="16" rx="1.5" style="animation-delay:0.97s"/>
+<rect class="cc" x="942" y="388" width="17" height="16" rx="1.5" style="animation-delay:1.04s"/>
+<rect class="cc" x="961" y="388" width="17" height="16" rx="1.5" style="animation-delay:1.11s"/>
+<rect class="cc" x="980" y="388" width="17" height="16" rx="1.5" style="animation-delay:1.18s"/>
+<rect class="cc" x="999" y="388" width="17" height="16" rx="1.5" style="animation-delay:1.25s"/>
+<rect class="cc" x="1018" y="388" width="17" height="16" rx="1.5" style="animation-delay:1.32s"/>
+<rect class="cc" x="1037" y="388" width="17" height="16" rx="1.5" style="animation-delay:1.39s"/>
+<rect class="cc" x="904" y="406" width="17" height="16" rx="1.5" style="animation-delay:0.90s"/>
+<rect class="cc" x="923" y="406" width="17" height="16" rx="1.5" style="animation-delay:0.97s"/>
+<rect class="cc" x="942" y="406" width="17" height="16" rx="1.5" style="animation-delay:1.04s"/>
+<rect class="cc" x="961" y="406" width="17" height="16" rx="1.5" style="animation-delay:1.11s"/>
+<rect class="cc" x="980" y="406" width="17" height="16" rx="1.5" style="animation-delay:1.18s"/>
+<rect class="cc" x="999" y="406" width="17" height="16" rx="1.5" style="animation-delay:1.25s"/>
+<rect class="cc" x="1018" y="406" width="17" height="16" rx="1.5" style="animation-delay:1.32s"/>
+<rect class="cc" x="1037" y="406" width="17" height="16" rx="1.5" style="animation-delay:1.39s"/>
+<rect class="cc" x="904" y="424" width="17" height="16" rx="1.5" style="animation-delay:0.90s"/>
+<rect class="cc" x="923" y="424" width="17" height="16" rx="1.5" style="animation-delay:0.97s"/>
+<rect class="cc" x="942" y="424" width="17" height="16" rx="1.5" style="animation-delay:1.04s"/>
+<rect class="cc" x="961" y="424" width="17" height="16" rx="1.5" style="animation-delay:1.11s"/>
+<rect class="cc" x="980" y="424" width="17" height="16" rx="1.5" style="animation-delay:1.18s"/>
+<rect class="cc" x="999" y="424" width="17" height="16" rx="1.5" style="animation-delay:1.25s"/>
+<rect class="cc" x="1018" y="424" width="17" height="16" rx="1.5" style="animation-delay:1.32s"/>
+<rect class="cc" x="1037" y="424" width="17" height="16" rx="1.5" style="animation-delay:1.39s"/>
+<rect class="cc" x="904" y="442" width="17" height="16" rx="1.5" style="animation-delay:0.90s"/>
+<rect class="cc" x="923" y="442" width="17" height="16" rx="1.5" style="animation-delay:0.97s"/>
+<rect class="cc" x="942" y="442" width="17" height="16" rx="1.5" style="animation-delay:1.04s"/>
+<rect class="cc" x="961" y="442" width="17" height="16" rx="1.5" style="animation-delay:1.11s"/>
+<rect class="cc" x="980" y="442" width="17" height="16" rx="1.5" style="animation-delay:1.18s"/>
+<rect class="cc" x="999" y="442" width="17" height="16" rx="1.5" style="animation-delay:1.25s"/>
+<rect class="cc" x="1018" y="442" width="17" height="16" rx="1.5" style="animation-delay:1.32s"/>
+<rect class="cc" x="1037" y="442" width="17" height="16" rx="1.5" style="animation-delay:1.39s"/>
+<rect x="1062" y="388" width="82" height="70" rx="2" fill="#1d1607" stroke="#6b4c00"/>
+<text x="1103" y="400" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-weight="700" font-size="8.5" fill="#ffb000">TENSOR CORE</text>
+<rect class="mma" x="1081" y="406" width="10" height="10" rx="1" style="animation-delay:0.90s"/>
+<rect class="mma" x="1093" y="406" width="10" height="10" rx="1" style="animation-delay:0.99s"/>
+<rect class="mma" x="1105" y="406" width="10" height="10" rx="1" style="animation-delay:1.08s"/>
+<rect class="mma" x="1117" y="406" width="10" height="10" rx="1" style="animation-delay:1.17s"/>
+<rect class="mma" x="1081" y="418" width="10" height="10" rx="1" style="animation-delay:0.99s"/>
+<rect class="mma" x="1093" y="418" width="10" height="10" rx="1" style="animation-delay:1.08s"/>
+<rect class="mma" x="1105" y="418" width="10" height="10" rx="1" style="animation-delay:1.17s"/>
+<rect class="mma" x="1117" y="418" width="10" height="10" rx="1" style="animation-delay:1.26s"/>
+<rect class="mma" x="1081" y="430" width="10" height="10" rx="1" style="animation-delay:1.08s"/>
+<rect class="mma" x="1093" y="430" width="10" height="10" rx="1" style="animation-delay:1.17s"/>
+<rect class="mma" x="1105" y="430" width="10" height="10" rx="1" style="animation-delay:1.26s"/>
+<rect class="mma" x="1117" y="430" width="10" height="10" rx="1" style="animation-delay:1.35s"/>
+<rect class="mma" x="1081" y="442" width="10" height="10" rx="1" style="animation-delay:1.17s"/>
+<rect class="mma" x="1093" y="442" width="10" height="10" rx="1" style="animation-delay:1.26s"/>
+<rect class="mma" x="1105" y="442" width="10" height="10" rx="1" style="animation-delay:1.35s"/>
+<rect class="mma" x="1117" y="442" width="10" height="10" rx="1" style="animation-delay:1.44s"/>
+<rect x="904.0" y="462" width="35" height="14" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="921.5" y="471.9" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#9fb3a4">LD/ST</text>
+<rect x="942.5" y="462" width="35" height="14" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="960.0" y="471.9" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#9fb3a4">LD/ST</text>
+<rect x="981.0" y="462" width="35" height="14" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="998.5" y="471.9" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#9fb3a4">LD/ST</text>
+<rect x="1019.5" y="462" width="35" height="14" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="1037.0" y="471.9" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#9fb3a4">LD/ST</text>
+<rect x="1062" y="462" width="82" height="14" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="1103.0" y="471.9" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#9fb3a4">SFU</text>
+<rect x="656" y="498" width="488" height="26" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="900.0" y="514.6" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#9fb3a4">128 KB L1 Data Cache / Shared Memory</text>
+<rect x="656" y="536" width="56" height="22" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="684.0" y="550.2" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#9fb3a4">Tex</text>
+<rect x="718" y="536" width="56" height="22" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="746.0" y="550.2" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#9fb3a4">Tex</text>
+<rect x="780" y="536" width="56" height="22" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="808.0" y="550.2" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#9fb3a4">Tex</text>
+<rect x="842" y="536" width="56" height="22" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="870.0" y="550.2" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#9fb3a4">Tex</text>
+<rect x="904" y="536" width="240" height="22" rx="2" fill="#12201a" stroke="#24402c"/>
+<text x="1024.0" y="550.2" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#9fb3a4">RT Core</text>
 </svg>
