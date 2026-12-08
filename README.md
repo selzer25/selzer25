@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/sm121.svg" width="100%" alt="MAX SELZER. Arch sm_121a: m for Max, a for Alexander, s for Selzer. Beside it, one Blackwell SM with its CUDA cores and tensor cores">
+  <img src="assets/sm121.svg" width="100%" alt="A GB10 die with two SMs whose CUDA cores spell MAX and SELZER. sm_121a = m Max, a Alexander, s Selzer">
 </p>
 
 <p align="center">
