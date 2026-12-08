@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/sm121.svg" width="100%" alt="An sm_120 Blackwell chip with MAX SELZER etched on the die, beside one DGX Spark sm_121a SM with CUDA cores and tensor cores firing. sm_121a = Selzer, Max, Alexander">
+  <img src="assets/sm121.svg" width="100%" alt="A full sm_120 die, 170 SMs, whose cores spell MAX in white and SELZER in green, beside one DGX Spark sm_121a SM with CUDA cores and tensor cores firing. sm_121a = Selzer, Max, Alexander">
 </p>
 
 <p align="center">
